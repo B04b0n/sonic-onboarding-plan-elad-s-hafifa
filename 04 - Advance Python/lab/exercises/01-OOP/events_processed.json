@@ -1,0 +1,1608 @@
+{
+  "events": [
+    {
+      "event_id": 1,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:00:00",
+      "user_id": "user_3",
+      "status": "error",
+      "latency_ms": 170,
+      "user_country": "CA",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 2,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:00:10",
+      "user_id": "user_18",
+      "status": "ok",
+      "latency_ms": 805,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 3,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:00:20",
+      "user_id": "user_3",
+      "status": "timeout",
+      "latency_ms": 934,
+      "user_country": "CA",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 4,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:00:30",
+      "user_id": "user_17",
+      "status": "error",
+      "latency_ms": 260,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 5,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:00:40",
+      "user_id": "user_1",
+      "status": "error",
+      "latency_ms": 1898,
+      "user_country": "US",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 6,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:00:50",
+      "user_id": "user_16",
+      "status": "ok",
+      "latency_ms": 449,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 7,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:01:00",
+      "user_id": "user_17",
+      "status": "timeout",
+      "latency_ms": 1479,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 8,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:01:10",
+      "user_id": "user_8",
+      "status": "timeout",
+      "latency_ms": 109,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 9,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:01:20",
+      "user_id": "user_15",
+      "status": "error",
+      "latency_ms": 1374,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 10,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:01:30",
+      "user_id": "user_3",
+      "status": "ok",
+      "latency_ms": 1978,
+      "user_country": "CA",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 11,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:01:40",
+      "user_id": "user_12",
+      "status": "timeout",
+      "latency_ms": 316,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 12,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:01:50",
+      "user_id": "user_14",
+      "status": "ok",
+      "latency_ms": 352,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 13,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:02:00",
+      "user_id": "user_9",
+      "status": "ok",
+      "latency_ms": 1154,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 14,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:02:10",
+      "user_id": "user_4",
+      "status": "timeout",
+      "latency_ms": 1276,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 15,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:02:20",
+      "user_id": "user_3",
+      "status": "error",
+      "latency_ms": 369,
+      "user_country": "CA",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 16,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:02:30",
+      "user_id": "user_5",
+      "status": "error",
+      "latency_ms": 835,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 17,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:02:40",
+      "user_id": "user_3",
+      "status": "ok",
+      "latency_ms": 1091,
+      "user_country": "CA",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 18,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:02:50",
+      "user_id": "user_1",
+      "status": "timeout",
+      "latency_ms": 282,
+      "user_country": "US",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 19,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:03:00",
+      "user_id": "user_11",
+      "status": "ok",
+      "latency_ms": 919,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 20,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:03:10",
+      "user_id": "user_8",
+      "status": "ok",
+      "latency_ms": 1363,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 21,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:03:20",
+      "user_id": "user_8",
+      "status": "error",
+      "latency_ms": 1573,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 22,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:03:30",
+      "user_id": "user_7",
+      "status": "ok",
+      "latency_ms": 1445,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 23,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:03:40",
+      "user_id": "user_4",
+      "status": "timeout",
+      "latency_ms": 1941,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 24,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:03:50",
+      "user_id": "user_19",
+      "status": "ok",
+      "latency_ms": 1078,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 25,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:04:00",
+      "user_id": "user_1",
+      "status": "ok",
+      "latency_ms": 1605,
+      "user_country": "US",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 26,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:04:10",
+      "user_id": "user_16",
+      "status": "ok",
+      "latency_ms": 1060,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 27,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:04:20",
+      "user_id": "user_11",
+      "status": "ok",
+      "latency_ms": 1704,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 28,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:04:30",
+      "user_id": "user_2",
+      "status": "ok",
+      "latency_ms": 1006,
+      "user_country": "UK",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 29,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:04:40",
+      "user_id": "user_18",
+      "status": "error",
+      "latency_ms": 363,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 30,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:04:50",
+      "user_id": "user_12",
+      "status": "error",
+      "latency_ms": 135,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 31,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:05:00",
+      "user_id": "user_11",
+      "status": "error",
+      "latency_ms": 306,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 32,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:05:10",
+      "user_id": "user_14",
+      "status": "ok",
+      "latency_ms": 693,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 33,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:05:20",
+      "user_id": "user_7",
+      "status": "ok",
+      "latency_ms": 570,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 34,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:05:30",
+      "user_id": "user_11",
+      "status": "timeout",
+      "latency_ms": 768,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 35,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:05:40",
+      "user_id": "user_7",
+      "status": "error",
+      "latency_ms": 1777,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 36,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:05:50",
+      "user_id": "user_11",
+      "status": "ok",
+      "latency_ms": 147,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 37,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:06:00",
+      "user_id": "user_12",
+      "status": "ok",
+      "latency_ms": 183,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 38,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:06:10",
+      "user_id": "user_17",
+      "status": "timeout",
+      "latency_ms": 1220,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 39,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:06:20",
+      "user_id": "user_1",
+      "status": "error",
+      "latency_ms": 911,
+      "user_country": "US",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 40,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:06:30",
+      "user_id": "user_16",
+      "status": "ok",
+      "latency_ms": 653,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 41,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:06:40",
+      "user_id": "user_13",
+      "status": "timeout",
+      "latency_ms": 1409,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 42,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:06:50",
+      "user_id": "user_4",
+      "status": "timeout",
+      "latency_ms": 1558,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 43,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:07:00",
+      "user_id": "user_18",
+      "status": "error",
+      "latency_ms": 1402,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 44,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:07:10",
+      "user_id": "user_1",
+      "status": "timeout",
+      "latency_ms": 120,
+      "user_country": "US",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 45,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:07:20",
+      "user_id": "user_8",
+      "status": "error",
+      "latency_ms": 1743,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 46,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:07:30",
+      "user_id": "user_19",
+      "status": "error",
+      "latency_ms": 381,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 47,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:07:40",
+      "user_id": "user_4",
+      "status": "timeout",
+      "latency_ms": 388,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 48,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:07:50",
+      "user_id": "user_11",
+      "status": "ok",
+      "latency_ms": 1896,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 49,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:08:00",
+      "user_id": "user_17",
+      "status": "timeout",
+      "latency_ms": 1871,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 50,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:08:10",
+      "user_id": "user_16",
+      "status": "timeout",
+      "latency_ms": 1943,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 51,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:08:20",
+      "user_id": "user_2",
+      "status": "error",
+      "latency_ms": 791,
+      "user_country": "UK",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 52,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:08:30",
+      "user_id": "user_8",
+      "status": "timeout",
+      "latency_ms": 416,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 53,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:08:40",
+      "user_id": "user_7",
+      "status": "timeout",
+      "latency_ms": 1038,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 54,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:08:50",
+      "user_id": "user_2",
+      "status": "timeout",
+      "latency_ms": 1431,
+      "user_country": "UK",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 55,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:09:00",
+      "user_id": "user_2",
+      "status": "timeout",
+      "latency_ms": 1744,
+      "user_country": "UK",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 56,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:09:10",
+      "user_id": "user_12",
+      "status": "timeout",
+      "latency_ms": 1507,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 57,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:09:20",
+      "user_id": "user_17",
+      "status": "timeout",
+      "latency_ms": 926,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 58,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:09:30",
+      "user_id": "user_15",
+      "status": "timeout",
+      "latency_ms": 452,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 59,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:09:40",
+      "user_id": "user_18",
+      "status": "ok",
+      "latency_ms": 1218,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 60,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:09:50",
+      "user_id": "user_17",
+      "status": "timeout",
+      "latency_ms": 1670,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 61,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:10:00",
+      "user_id": "user_16",
+      "status": "error",
+      "latency_ms": 1788,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 62,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:10:10",
+      "user_id": "user_9",
+      "status": "error",
+      "latency_ms": 562,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 63,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:10:20",
+      "user_id": "user_16",
+      "status": "timeout",
+      "latency_ms": 1011,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 64,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:10:30",
+      "user_id": "user_19",
+      "status": "ok",
+      "latency_ms": 1494,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 65,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:10:40",
+      "user_id": "user_11",
+      "status": "error",
+      "latency_ms": 1433,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 66,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:10:50",
+      "user_id": "user_14",
+      "status": "error",
+      "latency_ms": 900,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 67,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:11:00",
+      "user_id": "user_19",
+      "status": "ok",
+      "latency_ms": 1236,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 68,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:11:10",
+      "user_id": "user_3",
+      "status": "error",
+      "latency_ms": 1826,
+      "user_country": "CA",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 69,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:11:20",
+      "user_id": "user_9",
+      "status": "ok",
+      "latency_ms": 1808,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 70,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:11:30",
+      "user_id": "user_5",
+      "status": "timeout",
+      "latency_ms": 632,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 71,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:11:40",
+      "user_id": "user_10",
+      "status": "timeout",
+      "latency_ms": 1784,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 72,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:11:50",
+      "user_id": "user_3",
+      "status": "timeout",
+      "latency_ms": 1705,
+      "user_country": "CA",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 73,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:12:00",
+      "user_id": "user_10",
+      "status": "ok",
+      "latency_ms": 1978,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 74,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:12:10",
+      "user_id": "user_12",
+      "status": "timeout",
+      "latency_ms": 1482,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 75,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:12:20",
+      "user_id": "user_19",
+      "status": "timeout",
+      "latency_ms": 796,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 76,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:12:30",
+      "user_id": "user_15",
+      "status": "ok",
+      "latency_ms": 1086,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 77,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:12:40",
+      "user_id": "user_9",
+      "status": "timeout",
+      "latency_ms": 775,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 78,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:12:50",
+      "user_id": "user_8",
+      "status": "timeout",
+      "latency_ms": 2000,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 79,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:13:00",
+      "user_id": "user_13",
+      "status": "ok",
+      "latency_ms": 1908,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 80,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:13:10",
+      "user_id": "user_19",
+      "status": "ok",
+      "latency_ms": 1895,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 81,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:13:20",
+      "user_id": "user_2",
+      "status": "ok",
+      "latency_ms": 406,
+      "user_country": "UK",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 82,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:13:30",
+      "user_id": "user_10",
+      "status": "ok",
+      "latency_ms": 1068,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 83,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:13:40",
+      "user_id": "user_15",
+      "status": "ok",
+      "latency_ms": 1428,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 84,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:13:50",
+      "user_id": "user_7",
+      "status": "error",
+      "latency_ms": 1784,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 85,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:14:00",
+      "user_id": "user_2",
+      "status": "ok",
+      "latency_ms": 159,
+      "user_country": "UK",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 86,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:14:10",
+      "user_id": "user_10",
+      "status": "ok",
+      "latency_ms": 500,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 87,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:14:20",
+      "user_id": "user_13",
+      "status": "timeout",
+      "latency_ms": 469,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 88,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:14:30",
+      "user_id": "user_17",
+      "status": "timeout",
+      "latency_ms": 469,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 89,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:14:40",
+      "user_id": "user_16",
+      "status": "error",
+      "latency_ms": 860,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 90,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:14:50",
+      "user_id": "user_7",
+      "status": "error",
+      "latency_ms": 1833,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 91,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:15:00",
+      "user_id": "user_19",
+      "status": "error",
+      "latency_ms": 1380,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 92,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:15:10",
+      "user_id": "user_14",
+      "status": "error",
+      "latency_ms": 1503,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 93,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:15:20",
+      "user_id": "user_3",
+      "status": "error",
+      "latency_ms": 847,
+      "user_country": "CA",
+      "is_premium": true,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 94,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:15:30",
+      "user_id": "user_15",
+      "status": "timeout",
+      "latency_ms": 1951,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 95,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:15:40",
+      "user_id": "user_5",
+      "status": "error",
+      "latency_ms": 1048,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 96,
+      "event_type": "view",
+      "timestamp": "2026-01-15T00:15:50",
+      "user_id": "user_4",
+      "status": "error",
+      "latency_ms": 575,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 23,
+        "error_count": 6,
+        "avg_latency": 1055.9565217391305
+      }
+    },
+    {
+      "event_id": 97,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:16:00",
+      "user_id": "user_16",
+      "status": "timeout",
+      "latency_ms": 493,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    },
+    {
+      "event_id": 98,
+      "event_type": "login",
+      "timestamp": "2026-01-15T00:16:10",
+      "user_id": "user_10",
+      "status": "timeout",
+      "latency_ms": 1276,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 19,
+        "error_count": 7,
+        "avg_latency": 1158.842105263158
+      }
+    },
+    {
+      "event_id": 99,
+      "event_type": "purchase",
+      "timestamp": "2026-01-15T00:16:20",
+      "user_id": "user_19",
+      "status": "ok",
+      "latency_ms": 1454,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 26,
+        "error_count": 8,
+        "avg_latency": 1158.5
+      }
+    },
+    {
+      "event_id": 100,
+      "event_type": "checkout",
+      "timestamp": "2026-01-15T00:16:30",
+      "user_id": "user_6",
+      "status": "ok",
+      "latency_ms": 649,
+      "user_country": "UNKNOWN",
+      "is_premium": false,
+      "enriched_at": "2026-11-26T13:55:54.871775",
+      "type_stats": {
+        "count": 32,
+        "error_count": 8,
+        "avg_latency": 1008.75
+      }
+    }
+  ],
+  "metadata": {
+    "total_events": 100,
+    "saved_at": "2026-11-26T13:55:54.880892"
+  }
+}
