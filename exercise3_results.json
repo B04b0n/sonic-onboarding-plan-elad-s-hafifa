@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-11-30T09:19:13.524911",
+  "sequential": {
+    "io_time": 18.474954900040757,
+    "cpu_time": 1.3366797000053339,
+    "total": 19.81163460004609
+  },
+  "threading": {
+    "io_time": 5.31638189998921,
+    "cpu_time": 0.6829499999876134,
+    "total": 5.9993318999768235,
+    "io_speedup": 3.4750992775891913,
+    "cpu_speedup": 1.957214583834215
+  },
+  "multiprocessing": {
+    "io_time": 58.8201362999971,
+    "cpu_time": 42.08904779999284,
+    "total": 100.90918409998994,
+    "io_speedup": 0.3140923510583852,
+    "cpu_speedup": 0.03175837349320032
+  },
+  "async": {
+    "io_time": 1.7567288000136614,
+    "cpu_time": 1.9326646000263281,
+    "total": 3.6893934000399895,
+    "io_speedup": 10.516680150002143,
+    "cpu_speedup": 0.6916252825177864
+  },
+  "recommendations": {
+    "io_bound": "Async > Threading > Multiprocessing",
+    "cpu_bound": "Multiprocessing > Threading \u2248 Sequential",
+    "mixed": "Async + Multiprocessing or Multiprocessing alone"
+  }
+}
